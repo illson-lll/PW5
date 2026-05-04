@@ -1,0 +1,31 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body{background: #EBF4F5;
+background: linear-gradient(90deg,rgba(235, 244, 245, 1) 0%, rgb(224, 220, 181) 100%);}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(20px); }
+    75% { transform: translateX(-20px); }
+    100% { transform: translateX(0); }
+}
+
+
+
+
+.minw{
+
+    flex: 1 1 auto;
+}
+
+.shake {
+    animation: shake 0.4s ease-in-out;
+    color: red !important;
+}
+@media (max-width: 480px) {
+    .registration-column {
+        min-width: 100%;
+    }
+}
